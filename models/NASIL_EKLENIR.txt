@@ -1,0 +1,11 @@
+Bu klasöre yüz algılama modeli (Haar cascade) konmalıdır.
+
+Gerekli dosya: haarcascade_frontalface_default.xml
+
+1) Şu adrese gidin:
+   https://github.com/opencv/opencv/tree/4.x/data/haarcascades
+2) haarcascade_frontalface_default.xml dosyasına tıklayın, sağ üstteki "Download raw file" (indir) simgesine basın.
+3) İndirilen dosyayı bu klasöre (models) kopyalayın.
+4) Visual Studio'da projeyi yeniden derleyin; dosya otomatik olarak çıktı klasörüne kopyalanır.
+
+Not: Bu dosya OpenCV projesine aittir. Depoya eklemeniz serbesttir (README'de belirtilmiştir).
