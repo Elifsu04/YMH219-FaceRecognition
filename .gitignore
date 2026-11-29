@@ -1,0 +1,16 @@
+# Visual Studio / .NET derleme çıktıları
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# Yüz örnekleri normalde Belgeler klasöründe saklanır; yanlışlıkla depoya girmesin
+faces/
+*.yml
+
+# Diğer
+*.log
+Thumbs.db
+desktop.ini

@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>FaceRecognitionApp</RootNamespace>
+    <AssemblyName>YMH219-FaceRecognition</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Emgu CV (OpenCV'nin .NET sarmalayıcısı). 4.* = en son kararlı 4.x sürümü; restore sonrası sabitlenebilir. -->
+    <PackageReference Include="Emgu.CV" Version="4.*" />
+    <PackageReference Include="Emgu.CV.Bitmap" Version="4.*" />
+    <PackageReference Include="Emgu.CV.runtime.windows" Version="4.*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- models klasöründeki yüz algılama modeli (XML) derlemede çıktı klasörüne kopyalanır. -->
+    <None Update="models\**" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
